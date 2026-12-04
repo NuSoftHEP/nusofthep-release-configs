@@ -8,10 +8,10 @@ packages:
     - '@1.7'
   dk2nudata:
     require:
-    - '@1.12'
+    - '@1.13'
   dk2nugenie:
     require:
-    - '@1.12'
+    - '@1.13'
   genie:
     require:
     - '@3.06.02'
@@ -21,28 +21,28 @@ packages:
     - ~qt
   geant4reweight:
     require:
-    - '@01.24'
+    - '@01.24.02'
   ppfx:
     require:
-    - '@02.22'
+    - '@02.22.01'
   nug4:
     require:
-    - '@1.20.00'
+    - '@1.20.01'
   nugen:
     require:
-    - '@1.25.00'
+    - '@1.25.01'
   nurandom:
     require:
     - '@1.12.00'
   nusimdata:
     require:
-    - '@1.30.00'
+    - '@1.30.01'
   nusystematics:
     require:
-    - '@1.08.00'
+    - '@1.08.01'
   nutools:
     require:
-    - '@3.24.00'
+    - '@3.24.01'
   py-torch:
     require:
     - '@2.7:'
@@ -54,4 +54,4 @@ packages:
     - '@1'
   systematicstools:
     require:
-    - '@1.06'
+    - '@1.06.00'
