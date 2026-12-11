@@ -17,7 +17,7 @@ packages:
     - '@=3.06.02.sbn4'
   geant4:
     require:
-    - '@10.6.2.1'
+    - '@10.6.2'
     - ~qt
   geant4reweight:
     require:
