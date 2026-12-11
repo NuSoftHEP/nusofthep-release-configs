@@ -11,7 +11,7 @@ packages:
     - '@=1.11.00'
   dk2nugenie:
     require:
-    - '@=1.11.00sbn4'
+    - '@=1.11.00'
   genie:
     require:
     - '@=3.06.02.sbn4'
