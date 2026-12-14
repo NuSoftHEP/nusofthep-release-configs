@@ -14,7 +14,7 @@ packages:
     - '@1.13'
   genie:
     require:
-    - '@3.06.02'
+    - '@=3.06.02'
   geant4:
     require:
     - '@11.2.2'
